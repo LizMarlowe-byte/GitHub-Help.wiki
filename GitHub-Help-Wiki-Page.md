@@ -1,4 +1,4 @@
-Welcome to the GitHub-Help wiki page! This page provides syntax, code, and examples to help you write in Markdown language.
+Welcome to the GitHub Help Wiki Page! This page provides syntax, code, and examples to help you write in Markdown language.
 
 # Table of Contents (TOCs):
 
