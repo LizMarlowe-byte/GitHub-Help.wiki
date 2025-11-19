@@ -16,6 +16,10 @@ Welcome to the GitHub Help Wiki Page! This page provides syntax, code, and examp
 #### Heading 4
 ##### Heading 5
 
+# Formatting
+## Italics
+_<text>_
+
 # Tables:
 
 |Information Type| Description|
