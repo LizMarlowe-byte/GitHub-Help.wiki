@@ -36,7 +36,7 @@ Welcome to the GitHub Help Wiki Page! This page provides syntax, code, and examp
 Example:
 [Liz.Marlowe@gmail.com](mailto:Liz.Marlowe@gmail.com)
 
-# Linking to a YouTube video:
+# Linking to YouTube videos:
 
 ## Example 1
 
