@@ -20,6 +20,9 @@ Welcome to the GitHub Help Wiki Page! This page provides syntax, code, and examp
 ## Italics
 _This is how you apply italics._
 
+## Bold
+**This is how you apply bold formatting to text**.
+
 # Tables:
 
 |Information Type| Description|
