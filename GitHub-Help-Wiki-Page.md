@@ -46,7 +46,7 @@ Example:
       </a>
 </div>
 
-NOTE: The unique URL to the video comes after v=. In this example, the unique URL of the video is: Z-vZuBX0Cmk. For the image, the unique URL comes after vi/. In this example, the unique URL of the image is: Z-vZuBX0Cmk.
+NOTE: The unique URL to the video comes after v=. In this example, the unique URL of the video is: Z-vZuBX0Cmk. For the image, the same unique URL comes after vi/. In this example, the unique URL of the image is: Z-vZuBX0Cmk.
 
 ## Example 2
 
@@ -55,5 +55,7 @@ NOTE: The unique URL to the video comes after v=. In this example, the unique UR
          <img src="https://img.youtube.com/vi/68ddwfpXHrE/0.jpg" style="width:100%;">
       </a>
 </div>
+
+In Example 2, the unique URL is: 68ddwfpXHrE. 
 
 
