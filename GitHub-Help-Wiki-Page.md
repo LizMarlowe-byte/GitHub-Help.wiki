@@ -1,6 +1,8 @@
 Welcome to the GitHub Help Wiki Page! This page provides syntax, code, and examples to help you write in Markdown language.
 
 # Table of Contents (TOCs)
+***
+
 
 # Table of Contents
 1. [Heading 1](#heading-1)
