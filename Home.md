@@ -1,4 +1,6 @@
-Welcome to the GitHub-Help wiki!
+Welcome to the GitHub-Help wiki page! This page provides syntax, code, and examples to help you write in Markdown language.
+
+# Table of Contents (TOCs):
 
 # Table of Contents
 1. [Introduction](#Introduction)
@@ -6,9 +8,15 @@ Welcome to the GitHub-Help wiki!
 3. [Heading 3](#this-is-the-third-heading)
 4. [Heading 4](#this-is-the-fourth-heading)
 
-# This is an Overview topic
+# Headings
 
-The x app allows you to create and save data.
+# Heading 1
+## Heading 2
+### Heading 3
+#### Heading 4
+##### Heading 5
+
+# Tables:
 
 |Information Type| Description|
 ---|---
@@ -22,19 +30,18 @@ The x app allows you to create and save data.
 |Data|Text|More text
 |Data|Text|More text
 
+# Linking to email addresses
+
 [link text](mailto:email address)
 Example:
 [Liz.Marlowe@gmail.com](mailto:Liz.Marlowe@gmail.com)
 
-## This is an overview topic
-Text textText textText textText textvText textText textText textText textText textText textText textvvText textText textText textText text
+# Linking to a YouTube video:
 
-### This is the third heading
-Text textvvText textText textText textText textText textText text
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
 
-#### This is the fourth heading
-
-##### Heading 5
-
-Welcome to the Tech-writing-portfolio wiki!
 
