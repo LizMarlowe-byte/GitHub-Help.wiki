@@ -3,10 +3,10 @@ Welcome to the GitHub Help Wiki Page! This page provides syntax, code, and examp
 # Table of Contents (TOCs):
 
 # Table of Contents
-1. [Introduction](#Introduction)
-2. [Heading 2](#this-is-an-overview-topic)
-3. [Heading 3](#this-is-the-third-heading)
-4. [Heading 4](#this-is-the-fourth-heading)
+1. [Heading 1](#heading-1)
+2. [Heading 2](#heading-2)
+3. [Heading 3](#heading-3)
+4. [Heading 4](#heading-4)
 
 # Headings
 
@@ -56,6 +56,6 @@ NOTE: The unique URL to the video comes after v=. In this example, the unique UR
       </a>
 </div>
 
-In Example 2, the unique URL is: 68ddwfpXHrE. 
+In [Example 2](#example-2), the unique URL is: 68ddwfpXHrE. 
 
 
