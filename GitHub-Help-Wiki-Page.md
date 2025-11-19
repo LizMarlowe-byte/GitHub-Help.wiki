@@ -18,7 +18,7 @@ Welcome to the GitHub Help Wiki Page! This page provides syntax, code, and examp
 
 # Formatting
 ## Italics
-_<text>_
+_This is how you apply italics._
 
 # Tables:
 
