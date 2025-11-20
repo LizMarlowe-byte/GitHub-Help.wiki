@@ -49,6 +49,13 @@ _This is how you apply italics._
 Example:
 [Liz.Marlowe@gmail.com](mailto:Liz.Marlowe@gmail.com)
 
+#Notes
+
+> **Note:** To install the enterprise version of Docmost, refer to the [Docmost enterprise installation instructions](https://docmost.com/docs/installation/).
+
+> [!NOTE]
+> To install the enterprise version of Docmost, refer to the [Docmost enterprise installation instructions](https://docmost.com/docs/installation/).
+
 # Linking
 
 [I'm an inline-style link](https://www.google.com)
