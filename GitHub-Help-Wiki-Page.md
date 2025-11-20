@@ -2,6 +2,8 @@ Welcome to the GitHub Help Wiki Page! This page provides syntax, code, and examp
 
 Here's also a link to a [Markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet).
 
+Here's a link to [GitHub Emoji Cheat Sheet](https://github.com/ikatyang/emoji-cheat-sheet).
+
 
 # Table of Contents (TOCs)
 
