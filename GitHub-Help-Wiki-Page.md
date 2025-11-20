@@ -47,6 +47,15 @@ _This is how you apply italics._
 Example:
 [Liz.Marlowe@gmail.com](mailto:Liz.Marlowe@gmail.com)
 
+# Linking
+
+[I'm an inline-style link](https://www.google.com)
+
+[I'm an inline-style link with title](https://www.google.com "Google's Homepage")
+
+[I'm a relative reference to a repository file](../blob/master/LICENSE)
+
+
 # Linking to YouTube videos:
 
 ## Example 1
