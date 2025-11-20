@@ -53,7 +53,8 @@ Example:
 
 [I'm an inline-style link with title](https://www.google.com "Google's Homepage")
 
-[I'm a relative reference to a repository file](../blob/master/LICENSE)
+[I'm a relative reference to a repository file](../<repository>/<category>/<page>)
+If you're already in the repository, don't include it: (../../wiki/User-Guide-1)
 
 
 # Linking to YouTube videos:
