@@ -1,5 +1,8 @@
 Welcome to the GitHub Help Wiki Page! This page provides syntax, code, and examples to help you write in Markdown language.
 
+Here's also a link to a [Markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet).
+
+
 # Table of Contents (TOCs)
 
 
