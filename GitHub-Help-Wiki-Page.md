@@ -43,6 +43,14 @@ _This is how you apply italics._
 |Data|Text|More text
 |Data|Text|More text
 
+# Images
+
+Example with an external URL: ![GitHub Logo](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)
+
+Example with a local image in my repo with Alt text and shows the title when hovering:
+
+![Diagram showing workflow](images/workflow-diagram.png "Workflow Diagram")
+
 # Linking to email addresses
 
 [link text](mailto:email address)
