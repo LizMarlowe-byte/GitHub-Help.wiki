@@ -1,8 +1,10 @@
 Welcome to the GitHub Help Wiki Page! This page provides syntax, code, and examples to help you write in Markdown language.
 
-Here's also a link to a [Markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet).
+# Additional resources
 
-Here's a link to [GitHub Emoji Cheat Sheet](https://github.com/ikatyang/emoji-cheat-sheet).
+* [Markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet)
+
+* [GitHub Emoji Cheat Sheet](https://github.com/ikatyang/emoji-cheat-sheet)
 
 
 # Table of Contents (TOCs)
@@ -51,6 +53,39 @@ Example with a local image in my repo with Alt text and shows the title when hov
 
 ![Diagram showing workflow](images/workflow-diagram.png "Workflow Diagram")
 
+# Basic Rules for Nesting Lists
+
+* Use 4 spaces (or 1 tab) to indent nested items.
+* You can mix numbered and bulleted lists.
+* Keep indentation consistent for proper rendering.
+
+## Numbered List with Bulleted Sublist
+
+1. Step one:
+    - Detail A
+    - Detail B
+2. Step two:
+    - Detail C
+
+## Bulleted List with Numbered Sublist
+
+- Main point:
+    1. Sub-step one
+    2. Sub-step two
+- Another point:
+    1. Sub-step three
+
+## Multiple levels of nesting
+
+1. Step one:
+    - Detail A
+        * Sub-detail A1
+        * Sub-detail A2
+    - Detail B
+2. Step two:
+    - Detail C
+
+
 # Linking to email addresses
 
 [link text](mailto:email address)
@@ -66,9 +101,9 @@ Example:
 
 # Linking
 
-[I'm an inline-style link](https://www.google.com)
+[I'm an external inline-style link](https://www.google.com)
 
-[I'm an inline-style link with title](https://www.google.com "Google's Homepage")
+[I'm an external inline-style link with title](https://www.google.com "Google's Homepage")
 
 [I'm a relative reference to a repository file](../<repository>/<category>/<page>)
 If you're already in the repository, don't include it: (../../wiki/User-Guide-1)
