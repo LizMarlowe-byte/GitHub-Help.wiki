@@ -39,11 +39,11 @@ _This is how you apply italics._
 |Task| Use it to provide instructional information.
 |Reference|Use it to provide reference information.
 
-|col1|col2|col3|
---- | --- | -- |
-|Data|Text|More text
-|Data|Text|More text
-|Data|Text|More text
+|col1|col2|
+--- | --- |
+|Data|Text|
+|Data|Text|
+|Data|Text|
 
 # Images
 
