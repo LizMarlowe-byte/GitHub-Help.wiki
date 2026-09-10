@@ -1,6 +1,6 @@
 # Export non-PII user data from the previous month
 
-To support web analytics, market research, and performance tracking, export user data from the previous month that is anonymous or non-PII (Non-Personally Identifiable Information). Non-PII data _cannot_ be used on its own to identify a specific individual, and is commonly used for analytics, reporting, and research purposes. 
+To support web analytics, market research, and performance tracking, export user data from the previous month that is anonymous or non-PII (Non-Personally Identifiable Information). Non-PII data _cannot_ be used on its own to trace, contact, or identify a specific individual. 
 
 **Procedure**
 
