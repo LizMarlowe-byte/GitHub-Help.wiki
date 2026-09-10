@@ -16,9 +16,9 @@ To support web analytics, market research, and performance tracking, export user
 
 5. From **Date Range**, specify the previous month's date range:
 
-   1. In **Start Date**, select the first day of the previous month.
+   1. In **Start Date**, select the _first_ day of the previous month.
 
-   2. In **End Date**, select the last day of the previous month.
+   2. In **End Date**, select the _last_ day of the previous month.
 
 6. _Optional_. To save these settings for future use, select **Save Query**.
 
