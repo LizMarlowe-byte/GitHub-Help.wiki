@@ -6,7 +6,7 @@ Non-PII data _cannot_ be used on its own to trace, contact, or identify a specif
 
 **Procedure**
 
-1. From the PingOne Unified Admin Console, select **Advanced Data Export**.
+1. From the **PingOne Unified Admin Console**, select **Advanced Data Export**.
 
 2. From the **Source** drop-down field, select **Users**. 
 
