@@ -10,11 +10,11 @@ To support web analytics, market research, and performance tracking, export user
 
    > Note: When **Users** is selected, **Legacy Format** is unavailable.
 
-3. Do _not_ select **Include Metadata**.
+3. Leave **Include Metadata** cleared.
 
-4. Select **PII Obfuscation**.
+4. To remove personally identifiable information from the exported data, select **PII Obfuscation**.
 
-5. From **Date Range**, limit the date range to export the previous month's data only:
+5. From **Date Range**, specify the previous month's date range:
 
    1. In **Start Date**, select the first day of the previous month.
 
