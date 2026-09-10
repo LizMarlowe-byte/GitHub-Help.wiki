@@ -18,7 +18,7 @@ Non-PII data _cannot_ be used on its own to trace, contact, or identify a specif
 
    This setting protects user data by intentionally scrambling, masking, or altering it so that it becomes unreadable, while still remaining         functional for data analysis.
 
-5. From **Date Range**:
+5. From **Date Range**, limit the date range to last month to export last month's user data:
 
    1. In the **Start Date** field, select the _first_ day of the previous month. For example, 08/01/2026.
 
