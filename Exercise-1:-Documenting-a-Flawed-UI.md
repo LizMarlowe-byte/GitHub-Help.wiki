@@ -14,9 +14,7 @@ To support web analytics, market research, and performance tracking, export user
 
 4. Select **PII Obfuscation**.
 
-   This setting protects user data by intentionally scrambling, masking, or altering it so that it becomes unreadable, while still remaining         functional for data analysis.
-
-5. From **Date Range**, limit the date range to export last month's data only:
+5. From **Date Range**, limit the date range to export the previous month's data only:
 
    1. In **Start Date**, select the first day of the previous month.
 
