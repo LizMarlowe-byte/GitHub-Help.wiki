@@ -28,4 +28,15 @@ To support web analytics, market research, and performance tracking, export non-
 
    The system downloads the non-PII user data to your local drive.
 
-   
+
+Exercise 4: Reviewing AI-Assisted Docs-as-Code Content
+
+# Session Lockout overview
+
+After five consecutive failed login attempts for the same account, the Session Lockout feature locks the account for 15 minutes. During the lockout period, the system rejects all login attempts for that account and displays a detailed error message. All lockout events are written to the security audit log.
+
+Depending on the security policy, administrators can change the thresholds for login attempts and the duration of the lockout. For example, administrators can change the login attempts to three and the duration of the lockout to 10 minutes.
+
+
+
+
