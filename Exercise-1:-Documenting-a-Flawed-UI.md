@@ -14,7 +14,7 @@ To support web analytics, market research, and performance tracking, export user
 
 4. To remove personally identifiable information from the exported data, select **PII Obfuscation**.
 
-5. From **Date Range**, specify the previous month's date range:
+5. Under **Date Range**, select the previous month's date range:
 
    1. In **Start Date**, select the _first_ day of the previous month.
 
