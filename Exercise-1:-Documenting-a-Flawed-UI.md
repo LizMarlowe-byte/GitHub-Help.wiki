@@ -30,6 +30,6 @@ Non-PII data _cannot_ be used on its own to trace, contact, or identify a specif
 
 7. To export and download the data, select **Execute**.
 
-   The system downloads the data to your local drive.
+   The system downloads the non-PII user data to your local drive.
 
    
