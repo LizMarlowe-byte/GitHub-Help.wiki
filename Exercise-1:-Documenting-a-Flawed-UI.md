@@ -1,6 +1,7 @@
 # Export anonymous user data from last month
 
 To support web analytics, market research, and performance tracking, export user data for a specific date range that is anonymous or non-PII (Non-Personally Identifiable Information). 
+
 Non-PII data _cannot_ be used on its own to trace, contact, or identify a specific individual. It is anonymous and is used strictly for analytics and research purposes. 
 
 **Procedure**
