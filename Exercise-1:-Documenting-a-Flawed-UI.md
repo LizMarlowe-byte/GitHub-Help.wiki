@@ -1,6 +1,6 @@
 # Export non-PII user data from the previous month
 
-To support web analytics, market research, and performance tracking, export user data from the previous month that is anonymous or non-PII (Non-Personally Identifiable Information). Non-PII data _cannot_ be used on its own to trace, contact, or identify a specific individual. 
+To support web analytics, market research, and performance tracking, export non-PII (Non-Personally Identifiable Information) user data from the previous month. Non-PII data _cannot_ be used on its own to trace, contact, or identify a specific individual. 
 
 **Procedure**
 
@@ -12,7 +12,7 @@ To support web analytics, market research, and performance tracking, export user
 
 3. Leave **Include Metadata** cleared.
 
-4. To remove personally identifiable information from the exported data, select **PII Obfuscation**.
+4. To obfuscate personally identifiable information in the exported data, select **PII Obfuscation**.
 
 5. Under **Date Range**, select the previous month's date range:
 
